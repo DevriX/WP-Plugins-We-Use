@@ -43,3 +43,7 @@ This plugin allows you to quickly swap between user accounts in WordPress at the
 ## DX Testimonials
 A basic boilerplate for creating Custom Post Type for Testimonials.
 [DX Testimonials](https://github.com/DevriX/DX-Testimonials)
+
+## DX LLMS Edit
+A WordPress plugin that manages the creation and updating of the `llms.txt` file through a simple admin interface
+[DX LLMS Edit](https://github.com/DevriX/dx-llms-edit)
