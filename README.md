@@ -47,3 +47,7 @@ A basic boilerplate for creating Custom Post Type for Testimonials.
 ## DX LLMS Edit
 A WordPress plugin that manages the creation and updating of the `llms.txt` file through a simple admin interface
 [DX LLMS Edit](https://github.com/DevriX/dx-llms-edit)
+
+## DX Logger
+A structured application log for WordPress: one call writes an entry with a level, a channel, searchable references and a masked request and response. It comes with an admin page to search the log, retention per level, debug switches per area and a record of who viewed a payload.
+[DX Logger](https://github.com/DevriX/dx-logger)
